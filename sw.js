@@ -1,13 +1,13 @@
 // Rory's Talk Trail service worker.
 // Network first, so the app is always the latest version when online; falls back to the
-// cached copy when offline. CI replaces 2617f0b-test62 on every deploy so new versions take over.
-const CACHE = 'speechapp-test-2617f0b-test62';
+// cached copy when offline. CI replaces cddf5e8-test64 on every deploy so new versions take over.
+const CACHE = 'speechapp-test-cddf5e8-test64';
 // Files whose name changes whenever their content does (the .wasm, Rory's voice clips) live here
 // across versions, so they're only downloaded once; old ones are tidied up below.
 const STATIC = 'speechapp-test-static';
 
 // Every file of this build (CI fills this in), so the whole app works offline after one visit.
-const PRECACHE = ["11decab4fcee9843e4f5.wasm", "audio/letters.html", "audio/manifest.json", "bccfa839aa4b38489c76.wasm", "composeResources/com.zeronolidge.speechapp.res/font/andika_bold.ttf", "composeResources/com.zeronolidge.speechapp.res/font/noto_color_emoji.ttf", "composeResources/com.zeronolidge.speechapp.res/font/sniglet_extrabold.ttf", "composeResources/com.zeronolidge.speechapp.res/font/sniglet_regular.ttf", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "index.html", "manifest.webmanifest", "talkandlearn.js", "talkandlearn.js.LICENSE.txt", "talkandlearn.js.map"];
+const PRECACHE = ["8680c1516b2c1eff2e7e.wasm", "audio/letters.html", "audio/manifest.json", "bccfa839aa4b38489c76.wasm", "composeResources/com.zeronolidge.speechapp.res/font/andika_bold.ttf", "composeResources/com.zeronolidge.speechapp.res/font/noto_color_emoji.ttf", "composeResources/com.zeronolidge.speechapp.res/font/sniglet_extrabold.ttf", "composeResources/com.zeronolidge.speechapp.res/font/sniglet_regular.ttf", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "index.html", "manifest.webmanifest", "talkandlearn.js", "talkandlearn.js.LICENSE.txt", "talkandlearn.js.map"];
 
 const lasting = (path) => path.endsWith('.wasm') || /audio\/[0-9a-f-]+\.mp3$/.test(path);
 
@@ -25,7 +25,7 @@ self.addEventListener('install', (e) => {
 self.addEventListener('activate', (e) => {
     e.waitUntil(
         caches.keys()
-            .then((keys) => Promise.all(keys.filter((k) => k.startsWith('speechapp-test-') && k !== CACHE && k !== STATIC && k !== 'speechapp-test-vosk').map((k) => caches.delete(k))))
+            .then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== STATIC && k !== 'speechapp-test-vosk').map((k) => caches.delete(k))))
             // Keep only the .wasm files and voice clips this version uses.
             .then(() => Promise.all([
                 fetch('./talkandlearn.js').then((r) => r.text()),

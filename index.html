@@ -49,7 +49,7 @@
                 jobs.push(navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { return r.unregister(); })); }));
             }
             if (window.caches) {
-                jobs.push(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k.indexOf('speechapp-test-') === 0; }).map(function (k) { return caches.delete(k); })); }));
+                jobs.push(caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }));
             }
             Promise.all(jobs).catch(function () {}).then(function () { location.reload(); });
         });
