@@ -1,3 +1,3 @@
 # SpeechApp-test
 
-Test build of claude-loop cddf5e8 (Titan Slither plus the test63 kitchen and Fruit Salad fixes), not the live app.
+Test build of claude-loop 22ec0ab (Titan Slither test65: smooth lane-change tube, modeled word loop, no turtles, quieter lines, clearer word pictures), not the live app.
