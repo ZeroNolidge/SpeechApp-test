@@ -1,3 +1,3 @@
 # SpeechApp-test
 
-Test build of claude-loop 61773ed (Titan Slither test66: side-view S-snake cards, riders on top, Got it off the snake, fish-tap lock), not the live app.
+Test build of claude-loop b229223 (test67: Rory's Path + Rory's Car robot games, Titan looks/facts/words variety), not the live app.
