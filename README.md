@@ -1,3 +1,3 @@
 # SpeechApp-test
 
-Test build of claude-loop b229223 (test67: Rory's Path + Rory's Car robot games, Titan looks/facts/words variety), not the live app.
+Test build of claude-loop 16a9e93 (test68: Titan scenery/foreground variety, bank animals, fact gating, fireflies in sky), not the live app.
