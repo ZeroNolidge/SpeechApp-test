@@ -1,3 +1,3 @@
 # SpeechApp-test
 
-Test build of claude-loop 16a9e93 (test68: Titan scenery/foreground variety, bank animals, fact gating, fireflies in sky), not the live app.
+Test build of claude-loop b1f3109 (test69: responsive layout for phones, tablets and desktop, plus the t69b tidy), not the live app.
