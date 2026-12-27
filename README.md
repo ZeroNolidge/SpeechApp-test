@@ -1,3 +1,3 @@
 # SpeechApp-test
 
-Test build of claude-loop 2bdf952 (test70: Rory's Path logic ladder with its own practice tile, scenery on the Path boards, and the faded stones made flat and pale), not the live app.
+Test build of claude-loop ced495e (test71: Path Steps with B85 sunken stones, 4 variants/rung, gentler pacing and top-bar step picker + Rory's Flower Path 7-rung flower ladder), not the live app.
