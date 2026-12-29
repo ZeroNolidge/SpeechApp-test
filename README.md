@@ -1,3 +1,3 @@
 # SpeechApp-test
 
-Test build of claude-loop 999ad1f (test72: Rory's Odd One Out and Rory's Signs logic games, plus Rory's Flower Path rung 6), not the live app.
+Test build of claude-loop 7b48b93 (test73: What to practice switch with 4 groups, sound picker fallback, faded lands, "Which is different?" rename), not the live app.
